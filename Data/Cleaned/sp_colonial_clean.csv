@@ -1,0 +1,127 @@
+Country Name,ISO3,Rating,Score,col_any,colonizer
+Abu Dhabi,ARE,AA,3,1.0,britain
+Albania,ALB,BB,12,0.0,none
+Andorra,AND,A-,7,0.0,none
+Angola,AGO,B-,16,1.0,portugal
+Argentina,ARG,SD,99,1.0,spain
+Armenia,ARM,BB-,13,0.0,none
+Aruba,ABW,BBB+,8,1.0,netherlands
+Australia,AUS,AAA,1,1.0,britain
+Austria,AUT,AA+,2,0.0,none
+Azerbaijan,AZE,BB+,11,0.0,none
+Bahamas,BHS,BB-,13,1.0,britain
+Bahrain,BHR,B+,14,1.0,britain
+Bangladesh,BGD,B+,14,1.0,britain
+Barbados,BRB,B+,14,1.0,britain
+Belgium,BEL,AA,3,0.0,none
+Belize,BLZ,B-,16,1.0,multiple
+Benin,BEN,BB-,13,1.0,france
+Bermuda,BMU,A+,5,1.0,britain
+Bolivia,BOL,CCC-,19,1.0,spain
+Bosnia & Herzegovina,BIH,B+,14,0.0,none
+Botswana,BWA,BBB,9,1.0,britain
+Brazil,BRA,BB,12,1.0,portugal
+Bulgaria,BGR,BBB+,8,0.0,none
+Burkina Faso,BFA,CCC+,17,1.0,france
+Cameroon,CMR,B-,16,1.0,multiple
+Canada,CAN,AAA,1,1.0,multiple
+Cape Verde,CPV,B,15,1.0,portugal
+Chile,CHL,A+,5,1.0,spain
+China,CHN,A+,5,0.0,none
+Colombia,COL,BB+,11,1.0,spain
+Cook Islands,COK,B+,14,1.0,britain
+Costa Rica,CRI,BB,12,1.0,spain
+Croatia,HRV,A-,7,0.0,none
+Curacao,CUW,BBB-,10,1.0,netherlands
+Cyprus,CYP,A-,7,1.0,britain
+Czech Republic,CZE,AA,3,0.0,none
+Dem.Rep. Congo,COD,B-,16,1.0,belgium
+Denmark,DNK,AAA,1,0.0,none
+Dominican Republic,DOM,BB,12,1.0,spain
+Ecuador,ECU,B-,16,1.0,spain
+Egypt,EGY,B,15,1.0,britain
+El Salvador,SLV,B-,16,1.0,spain
+Fiji,FJI,B+,14,1.0,britain
+Finland,FIN,AA+,2,0.0,none
+France,FRA,A+,5,0.0,none
+Georgia,GEO,BB,12,0.0,none
+Germany,DEU,AAA,1,0.0,none
+Ghana,GHA,CCC+,17,1.0,multiple
+Greece,GRC,BBB,9,0.0,none
+Guatemala,GTM,BB+,11,1.0,spain
+Honduras,HND,BB-,13,1.0,spain
+Hong Kong,HKG,AA+,2,1.0,britain
+Hungary,HUN,BBB-,10,0.0,none
+Iceland,ISL,A+,5,0.0,none
+India,IND,BBB,9,1.0,britain
+Indonesia,IDN,BBB,9,1.0,netherlands
+Iraq,IRQ,B-,16,1.0,britain
+Ireland,IRL,AA,3,0.0,none
+Israel,ISR,A,6,1.0,britain
+Italy,ITA,BBB+,8,0.0,none
+Jamaica,JAM,BB,12,1.0,multiple
+Japan,JPN,A+,5,0.0,none
+Jersey,JEY,AA-,4,1.0,britain
+Jordan,JOR,BB-,13,1.0,britain
+Kazakhstan,KAZ,BBB-,10,0.0,none
+Kenya,KEN,B,15,1.0,britain
+Kuwait,KWT,A+,5,1.0,britain
+Latvia,LVA,A,6,0.0,none
+Lebanon,LBN,CCC,18,1.0,france
+Liechtenstein,LIE,AAA,1,0.0,none
+Lithuania,LTU,A,6,0.0,none
+Luxembourg,LUX,AAA,1,0.0,none
+Macedonia,MKD,BB-,13,0.0,none
+Malaysia,MYS,A,6,1.0,multiple
+Malta,MLT,A-,7,0.0,none
+Mauritius,MUS,BBB-,10,1.0,multiple
+Mexico,MEX,BBB+,8,1.0,spain
+Mongolia,MNG,BB-,13,0.0,none
+Montserrat,MSR,BBB-,10,1.0,britain
+Morocco,MAR,BBB-,10,1.0,multiple
+Mozambique,MOZ,SD,99,1.0,portugal
+Netherlands,NLD,AAA,1,0.0,none
+New Zealand,NZL,AAA,1,1.0,britain
+Nicaragua,NIC,B+,14,1.0,spain
+Nigeria,NGA,B-,16,1.0,britain
+Norway,NOR,AAA,1,0.0,none
+Oman,OMN,BBB-,10,0.0,none
+Pakistan,PAK,B-,16,1.0,britain
+Panama,PAN,BBB-,10,1.0,spain
+Papua New Guinea,PNG,B-,16,1.0,britain
+Paraguay,PRY,BB+,11,1.0,spain
+Peru,PER,BBB,9,1.0,spain
+Philippines,PHL,BBB+,8,1.0,spain
+Poland,POL,A,6,0.0,none
+Portugal,PRT,A+,5,0.0,none
+Qatar,QAT,AA,3,1.0,britain
+Romania,ROU,BBB-,10,0.0,none
+Rwanda,RWA,B+,14,1.0,multiple
+San Marino,SMR,BBB+,8,0.0,none
+Saudi Arabia,SAU,A+,5,0.0,none
+Senegal,SEN,B-,16,1.0,multiple
+Serbia,SRB,BBB-,10,0.0,none
+Singapore,SGP,AAA,1,1.0,britain
+Slovakia,SVK,A+,5,0.0,none
+Slovenia,SVN,AA,3,0.0,none
+South Africa,ZAF,BB,12,1.0,multiple
+South Korea,KOR,AA,3,0.0,none
+Spain,ESP,A+,5,0.0,none
+Sri Lanka,LKA,CCC+,17,1.0,multiple
+Suriname,SUR,CCC+,17,1.0,netherlands
+Sweden,SWE,AAA,1,0.0,none
+Switzerland,CHE,AAA,1,0.0,none
+Taiwan,TWN,AA+,2,0.0,none
+Thailand,THA,A-,7,0.0,none
+Togo,TGO,B+,14,1.0,multiple
+Trinidad and Tobago,TTO,BBB-,10,1.0,multiple
+Turkey,TUR,BB-,13,0.0,none
+Uganda,UGA,B-,16,1.0,britain
+Ukraine,UKR,CCC+,17,0.0,none
+United Arab Emirates,ARE,AA,3,1.0,britain
+United Kingdom,GBR,AA,3,0.0,none
+United States,USA,AA+,2,1.0,britain
+Uruguay,URY,BBB+,8,1.0,multiple
+Vietnam,VNM,BB+,11,1.0,france
+Zambia,ZMB,CCC+,17,1.0,britain
+Cote d'Ivoire,CIV,BB,12,1.0,france
